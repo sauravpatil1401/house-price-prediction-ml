@@ -1,0 +1,11 @@
+area,bedrooms,bathrooms,kitchen,hall,balcony,location,price
+1000,2,2,1,1,1,rural,500000
+1200,3,2,1,1,2,urban,1500000
+900,2,1,1,1,0,rural,450000
+1500,3,2,2,1,2,semi-urban,1200000
+1100,2,2,1,1,1,semi-urban,1100000
+1800,4,3,2,1,2,urban,2200000
+800,1,1,1,1,0,rural,350000
+1400,3,2,1,1,2,urban,1800000
+1000,2,1,1,1,1,semi-urban,900000
+1600,3,3,2,1,2,urban,2100000
